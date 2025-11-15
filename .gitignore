@@ -1,0 +1,15 @@
+# Cấu trúc Build ROS/Colcon/AMENT
+build/
+install/
+log/
+
+# Thư mục Python/Môi trường ảo
+__pycache__/
+*.pyc
+venv/
+*.egg-info
+
+# Dữ liệu/Mô hình AI lớn (Nếu sau này có)
+*.pt
+*.onnx
+*.engine
